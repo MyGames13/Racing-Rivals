@@ -1,0 +1,2 @@
+com/DreamTech/RacingRivals/BuildConfig.java
+ com.DreamTech.RacingRivals.BuildConfig

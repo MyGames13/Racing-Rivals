@@ -120,8 +120,6 @@
 -define:ENABLE_LEGACY_INPUT_MANAGER
 -define:CSHARP_7_OR_LATER
 -define:CSHARP_7_3_OR_NEWER
--r:"Assets/Vehicle Physics Pro/Sdk/Editor/VehiclePhysics_Editor.dll"
--r:"Assets/Vehicle Physics Pro/Sdk/VehiclePhysics.dll"
 -r:"C:/Program Files/Unity/Hub/Editor/2021.3.10f1/Editor/Data/Managed/UnityEditor.Graphs.dll"
 -r:"C:/Program Files/Unity/Hub/Editor/2021.3.10f1/Editor/Data/Managed/UnityEngine/UnityEditor.CoreModule.dll"
 -r:"C:/Program Files/Unity/Hub/Editor/2021.3.10f1/Editor/Data/Managed/UnityEngine/UnityEditor.DeviceSimulatorModule.dll"
@@ -378,8 +376,9 @@
 -r:"Library/Bee/artifacts/1300b0aE.dag/UnityEditor.UI.ref.dll"
 -r:"Library/Bee/artifacts/1300b0aE.dag/UnityEngine.TestRunner.ref.dll"
 -r:"Library/Bee/artifacts/1300b0aE.dag/UnityEngine.UI.ref.dll"
+"Assets/GearSystem-main/TutorialInfo/Scripts/Editor/ReadmeEditor.cs"
 "Assets/PROMETEO - Car Controller/Editor/PrometeoEditor.cs"
-"Assets/Vehicle Physics Pro/Scenes/UI/Editor/GaugeInspector.cs"
+"Assets/Scripts/Editor/CustomEditor.cs"
 -langversion:9.0
 
 /deterministic
